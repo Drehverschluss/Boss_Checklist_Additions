@@ -14,6 +14,9 @@ import com.yori3o.boss_checklist.impl.PlatformUtil;
 
 @Mixin(value = BossRegistry.class, remap = false)
 public abstract class BossRegistryMixin {
+    // Only for Boss Checklist 5.3.x, which keeps a boss only if a mod with the namespace of its id is loaded.
+    // From 5.4.0 on, Boss Checklist checks the entity registry itself and no longer calls isModLoaded here,
+    // so this redirect finds no target (require = 0, intended).
     @Redirect(method = "reload",
             at = @At(value = "INVOKE", target = "Lcom/yori3o/boss_checklist/impl/PlatformUtil;isModLoaded(Ljava/lang/String;)Z"),
             require = 0)

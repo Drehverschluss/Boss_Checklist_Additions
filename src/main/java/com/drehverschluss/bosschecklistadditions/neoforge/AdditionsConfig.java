@@ -12,7 +12,8 @@ public final class AdditionsConfig {
     private static final ModConfigSpec.Builder CLIENT_BUILDER = new ModConfigSpec.Builder();
 
     private static final ModConfigSpec.BooleanValue HIDE_MISSING_ENTITIES = CLIENT_BUILDER
-            .comment("Remove Boss Checklist entries whose entity does not exist in the registry (e.g. outdated default entries).")
+            .comment("Remove Boss Checklist entries whose entity does not exist in the registry (e.g. outdated default entries).",
+                    "Only has an effect with Boss Checklist 5.3.x. From 5.4.0 on, Boss Checklist removes such entries itself.")
             .translation("boss_checklist_additions.configuration.hideMissingEntities")
             .define("hideMissingEntities", true);
 

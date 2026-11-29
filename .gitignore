@@ -39,10 +39,13 @@ run/
 repo/
 !**/src/**/repo/
 
-### Local mod jars ###
-libs/**/*.jar
+### Lokale Projekt-Ordner (nicht im Repo) ###
+CLAUDE.md
+.claude/
+Konzept/
+CurseforgeSachen/
+*-Prompt.txt
+libs/
 
-### Interne Dateien ###
-Curseforge Sachen/
-BossChecklistAdditions-*.md
-BossChecklistAdditions-*.txt
+### Probe test (dedicated server dir)
+run-server/
